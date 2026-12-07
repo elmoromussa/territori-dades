@@ -1,0 +1,31 @@
+{
+ "app_minima": "3.0.0",
+ "dades": "2026.12",
+ "esquema": 1,
+ "fitxers": [
+  {
+   "dades": "2026.12",
+   "esquema": 1,
+   "fitxer": "pv.sqlite.gz",
+   "nom": "País Valencià",
+   "pes": 13576906,
+   "pes_obert": 36651008,
+   "rectangle": "37.84624,-1.52657,40.78722,0.68987",
+   "sha256": "fc77626a4c4bc3a424a24b940682693bd743b486788c0c7b45c4cd2c40676d6f",
+   "territori": "pv",
+   "toponims": 125546
+  },
+  {
+   "dades": "2026.12",
+   "esquema": 1,
+   "fitxer": "and.sqlite.gz",
+   "nom": "Andorra",
+   "pes": 326389,
+   "pes_obert": 1024000,
+   "rectangle": "42.43082,1.40927,42.65352,1.78412",
+   "sha256": "74d17a67650f135994352975062aa271b0390ee1f8c448cef04bc0faf8e2ca01",
+   "territori": "and",
+   "toponims": 2938
+  }
+ ]
+}
