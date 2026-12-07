@@ -9,7 +9,7 @@ Fitxers de topònims que baixa l'app **Territori** (Android, `com.panograma.terr
 
 És una base SQLite comprimida amb gzip. L'app en comprova la suma SHA-256 abans d'instal·lar-la.
 
-Versió de les dades: **2026.12.3**.
+Versió de les dades: **2026.12.4**.
 
 ## Fonts i llicències
 
