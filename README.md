@@ -5,17 +5,23 @@ Fitxers de topònims que baixa l'app **Territori** (Android, `com.panograma.terr
 | Fitxer | Què porta |
 | --- | --- |
 | `index.json` | Llista de fitxers disponibles, amb la versió de les dades, el pes i la suma SHA-256 de cadascun |
-| `tot.sqlite.gz` | Tots els topònims en un sol fitxer: de moment País Valencià (125.546) i Andorra (2.938); la resta de territoris s'hi afegiran |
+| `tot.sqlite.gz` | Tots els topònims en un sol fitxer (566.076): País Valencià, Catalunya, Illes Balears, Franja de Ponent, Catalunya Nord, Andorra, l'Alguer i el Carxe |
 
 És una base SQLite comprimida amb gzip. L'app en comprova la suma SHA-256 abans d'instal·lar-la.
 
-Versió de les dades: **2026.12**.
+Versió de les dades: **2026.12.1**.
 
 ## Fonts i llicències
 
 - **País Valencià:** Nomenclàtor Toponímic Valencià. © Institut Cartogràfic Valencià, Generalitat. CC BY 4.0.
-- **Municipi i comarca del País Valencià:** calculats amb els límits municipals de l'Institut Cartogràfic Valencià (servei «Delimitaciones»). CC BY 4.0.
+- **Catalunya:** Nomenclàtor de Catalunya (base de topònims). © Institut Cartogràfic i Geològic de Catalunya. CC BY 4.0.
+- **Illes Balears:** Nomenclàtor Geogràfic de les Illes Balears. Govern de les Illes Balears.
+- **Franja de Ponent:** Nomenclátor Geográfico de Aragón. Instituto Geográfico de Aragón.
+- **Catalunya Nord:** BD TOPO. © IGN França. Licence Ouverte 2.0.
 - **Andorra:** Nomenclàtor d'Andorra. Govern d'Andorra.
+- **L'Alguer:** Istituto Geografico Militare (CC BY 4.0); Rafael Caria, «Toponomastica algherese» (1993); Regione Autonoma della Sardegna; col·laboradors d'OpenStreetMap (ODbL); Wikidata (CC0).
+- **El Carxe:** Acadèmia Valenciana de la Llengua, «Toponímia dels Pobles Valencians: el Carxe» (2017); Nomenclátor Geográfico Básico de España, © Instituto Geográfico Nacional, CC BY 4.0.
+- **Municipi i comarca:** calculats amb els límits municipals de l'Institut Cartogràfic Valencià, l'Institut Cartogràfic i Geològic de Catalunya, la IDEIB i l'Instituto Geográfico de Aragón.
 
 Els topònims s'han classificat en nou categories i se'ls ha assignat un rang d'importància per a mostrar-los al mapa; els noms i les posicions són els de les fonts.
 

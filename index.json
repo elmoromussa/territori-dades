@@ -1,23 +1,29 @@
 {
  "app_minima": "3.0.0",
- "dades": "2026.12",
+ "dades": "2026.12.1",
  "esquema": 1,
  "fitxers": [
   {
-   "dades": "2026.12",
+   "dades": "2026.12.1",
    "esquema": 1,
    "fitxer": "tot.sqlite.gz",
    "nom": "Tots els topònims",
-   "pes": 12121723,
-   "pes_obert": 34533376,
-   "rectangle": "37.84624,-1.52657,42.65352,1.78412",
-   "sha256": "4a1c5988c5109f39ded3a336c75dfdd956b60a6aa3a4b069b43ab57aeb4d32c2",
+   "pes": 48786543,
+   "pes_obert": 145641472,
+   "rectangle": "37.84624,-1.52657,42.96323,8.4189",
+   "sha256": "9eb34caf20895be8e735816079f482babd9051d30a3ba44393d657b28c0fbacb",
    "territori": "tot",
    "territoris": [
     "País Valencià",
-    "Andorra"
+    "Catalunya",
+    "Illes Balears",
+    "Franja de Ponent",
+    "Catalunya Nord",
+    "Andorra",
+    "l'Alguer",
+    "el Carxe"
    ],
-   "toponims": 128484
+   "toponims": 566076
   }
  ]
 }
