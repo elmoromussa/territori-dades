@@ -1,0 +1,66 @@
+# Vigilant: cada dia demana un tros de mapa a cada servei que usa l'app
+# Territori. Si algun falla dos vegades seguides, obri una incidència (GitHub
+# n'envia un correu). Quan tot torna a anar bé, la tanca.
+name: Vigilant dels mapes
+
+on:
+  schedule:
+    # Cada dia a les 6.17 (hora universal).
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "vigilant/**"
+      - ".github/workflows/vigilant.yml"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: vigilant
+  cancel-in-progress: false
+
+jobs:
+  sonda:
+    name: Prova les fonts de mapa
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      # Les execucions programades esperen deu minuts abans de tornar a
+      # provar les fonts que fallen; les de prova, no esperen.
+      - name: Prova cada font
+        id: sonda
+        run: |
+          espera=0
+          if [ "${{ github.event_name }}" = "schedule" ]; then espera=600; fi
+          set +e
+          python3 vigilant/sonda.py --espera "$espera" --informe informe.md
+          echo "codi=$?" >> "$GITHUB_OUTPUT"
+          cat informe.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Només les execucions programades i les manuals toquen la incidència.
+      - name: Obri o tanca la incidència
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITOL: "Vigilant: hi ha fonts de mapa que no responen"
+        run: |
+          oberta=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --search "in:title \"$TITOL\"" --json number --jq '.[0].number // empty')
+          if [ "${{ steps.sonda.outputs.codi }}" != "0" ]; then
+            if [ -n "$oberta" ]; then
+              gh issue comment "$oberta" --repo "$GITHUB_REPOSITORY" --body-file informe.md
+            else
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITOL" --body-file informe.md
+            fi
+          elif [ -n "$oberta" ]; then
+            gh issue close "$oberta" --repo "$GITHUB_REPOSITORY" \
+              --comment "Totes les fonts tornen a respondre bé."
+          fi
+
+      - name: Marca l'execució com a fallada
+        if: steps.sonda.outputs.codi != '0'
+        run: exit 1

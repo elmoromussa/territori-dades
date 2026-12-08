@@ -29,3 +29,9 @@ Els topònims s'han classificat en nou categories i se'ls ha assignat un rang d'
 ## Com es generen
 
 Amb el programa `tools/dades/empaqueta.py` del repositori de l'app, a partir dels nomenclàtors oficials. No s'editen a mà.
+
+## Vigilant dels mapes
+
+La carpeta `vigilant/` no són dades de l'app: és una comprovació diària dels serveis de mapes que l'app usa (ICV, IGN, ICGC, IDEIB, IGN de França, Govern d'Andorra, INGV i OpenStreetMap). El programa `vigilant/sonda.py` demana a cada font un tros de mapa conegut (la llista és a `vigilant/sondes.json`) i comprova que torna una imatge de veres. S'executa cada dia a GitHub (`.github/workflows/vigilant.yml`); si una font falla dos vegades seguides, s'obri una incidència en este repositori, i es tanca sola quan tot torna a respondre.
+
+També es pot executar en un ordinador, amb Python i res més: `python vigilant/sonda.py`.
