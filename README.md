@@ -9,7 +9,7 @@ Fitxers de topònims que baixa l'app **Territori** (Android, `com.panograma.terr
 
 És una base SQLite comprimida amb gzip. L'app en comprova la suma SHA-256 abans d'instal·lar-la.
 
-Versió de les dades: **2026.12.5**.
+Versió de les dades: **2026.12.7**.
 
 ## Fonts i llicències
 
@@ -22,6 +22,7 @@ Versió de les dades: **2026.12.5**.
 - **L'Alguer:** Istituto Geografico Militare (CC BY 4.0); Rafael Caria, «Toponomastica algherese» (1993); Regione Autonoma della Sardegna; col·laboradors d'OpenStreetMap (ODbL); Wikidata (CC0).
 - **El Carxe:** Acadèmia Valenciana de la Llengua, «Toponímia dels Pobles Valencians: el Carxe» (2017); Nomenclátor Geográfico Básico de España, © Instituto Geográfico Nacional, CC BY 4.0.
 - **Municipi i comarca:** calculats amb els límits municipals de l'Institut Cartogràfic Valencià, l'Institut Cartogràfic i Geològic de Catalunya, la IDEIB i l'Instituto Geográfico de Aragón.
+- **Onomasticon Cataloniae:** per a uns 63.000 topònims el fitxer porta la referència (terme, volum, pàgina, columna i línia) del lloc on l'«Onomasticon Cataloniae» de Joan Coromines parla del nom, perquè l'app puga enllaçar la pàgina a la web de l'Institut d'Estudis Catalans (oncat.iec.cat). No porta text de l'obra ni el seu índex.
 
 Els topònims s'han classificat en nou categories i se'ls ha assignat un rang d'importància per a mostrar-los al mapa; els noms i les posicions són els de les fonts.
 
