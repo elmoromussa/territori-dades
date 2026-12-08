@@ -1,0 +1,31 @@
+# Comprova estat.json cada vegada que canvia: si no complix les normes de
+# l'app (adreces https de servidors coneguts, fonts que l'app coneix...), el
+# canvi queda marcat en roig abans de publicar-se.
+name: Comprova estat.json
+
+on:
+  pull_request:
+    paths:
+      - "estat.json"
+      - "vigilant/valida_estat.py"
+      - "vigilant/sondes.json"
+      - ".github/workflows/estat.yml"
+  push:
+    paths:
+      - "estat.json"
+      - "vigilant/valida_estat.py"
+      - "vigilant/sondes.json"
+      - ".github/workflows/estat.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  valida:
+    name: Valida estat.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valida
+        run: python3 vigilant/valida_estat.py estat.json
