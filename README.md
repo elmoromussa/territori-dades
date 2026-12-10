@@ -10,7 +10,7 @@ Fitxers de topònims que baixa l'app **Territori** (Android, `com.panograma.terr
 
 És una base SQLite comprimida amb gzip. L'app en comprova la suma SHA-256 abans d'instal·lar-la.
 
-Versió de les dades: **2026.12.9**.
+Versió de les dades: **2026.12.10**. La versió anterior (2026.12.9) es conserva a l'etiqueta `dades-2026.12.9`.
 
 ## Fonts i llicències
 
@@ -25,7 +25,7 @@ Versió de les dades: **2026.12.9**.
 - **Municipi i comarca:** calculats amb els límits municipals de l'Institut Cartogràfic Valencià, l'Institut Cartogràfic i Geològic de Catalunya, la IDEIB i l'Instituto Geográfico de Aragón.
 - **Onomasticon Cataloniae:** per a uns 69.000 topònims el fitxer porta la referència (terme, volum, pàgina, columna i línia) del lloc on l'«Onomasticon Cataloniae» de Joan Coromines parla del nom, perquè l'app puga enllaçar la pàgina a la web de l'Institut d'Estudis Catalans (oncat.iec.cat). No porta text de l'obra ni el seu índex.
 
-Els topònims s'han classificat en nou categories i se'ls ha assignat un rang d'importància per a mostrar-los al mapa; els noms i les posicions són els de les fonts.
+Els topònims s'han classificat en deu categories i se'ls ha assignat un rang d'importància per a mostrar-los al mapa; els noms i les posicions són els de les fonts.
 
 ## Com es generen
 

@@ -1,17 +1,17 @@
 {
  "app_minima": "3.0.0",
- "dades": "2026.12.9",
- "esquema": 1,
+ "dades": "2026.12.10",
+ "esquema": 2,
  "fitxers": [
   {
-   "dades": "2026.12.9",
-   "esquema": 1,
+   "dades": "2026.12.10",
+   "esquema": 2,
    "fitxer": "tot.sqlite.gz",
    "nom": "Tots els topònims",
-   "pes": 50549480,
-   "pes_obert": 151904256,
+   "pes": 50559763,
+   "pes_obert": 151965696,
    "rectangle": "37.84624,-1.52657,42.96323,8.4189",
-   "sha256": "2e81125b11ee6804c97c28f06d399bc7a13578417c37bc6a0311fedfe217372c",
+   "sha256": "96bd14ce4938e3c5a5dc38869370b00c02608e9eeb5ef817850bf3a25bcb7845",
    "territori": "tot",
    "territoris": [
     "País Valencià",
