@@ -10,7 +10,7 @@ Fitxers de topònims que baixa l'app **Territori** (Android, `com.panograma.terr
 
 És una base SQLite comprimida amb gzip. L'app en comprova la suma SHA-256 abans d'instal·lar-la.
 
-Versió de les dades: **2026.12.10**. La versió anterior (2026.12.9) es conserva a l'etiqueta `dades-2026.12.9`.
+Versió de les dades: **2026.12.11**. Porta els mateixos topònims que la 2026.12.10 i hi afig els senders senyalitzats (taula `sender`: 1.522 senders GR, PR, SL i altres). Les versions anteriors es conserven a les etiquetes `dades-2026.12.10` i `dades-2026.12.9`.
 
 ## Fonts i llicències
 
@@ -26,6 +26,7 @@ Versió de les dades: **2026.12.10**. La versió anterior (2026.12.9) es conserv
 - **Onomasticon Cataloniae:** per a uns 69.000 topònims el fitxer porta la referència (terme, volum, pàgina, columna i línia) del lloc on l'«Onomasticon Cataloniae» de Joan Coromines parla del nom, perquè l'app puga enllaçar la pàgina a la web de l'Institut d'Estudis Catalans (oncat.iec.cat). No porta text de l'obra ni el seu índex.
 
 Els topònims s'han classificat en deu categories i se'ls ha assignat un rang d'importància per a mostrar-los al mapa; els noms i les posicions són els de les fonts.
+- **Senders senyalitzats:** Xarxa de senders de la Comunitat Valenciana (© Generalitat Valenciana, CC BY 4.0); cercador de senders i tracks de la FEMECV (senders.femecv.com); rutes de senderisme d'OpenStreetMap (© Col·laboradors d'OpenStreetMap, ODbL).
 
 ## Com es generen
 
