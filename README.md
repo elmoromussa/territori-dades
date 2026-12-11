@@ -10,7 +10,7 @@ Fitxers de topònims que baixa l'app **Territori** (Android, `com.panograma.terr
 
 És una base SQLite comprimida amb gzip. L'app en comprova la suma SHA-256 abans d'instal·lar-la.
 
-Versió de les dades: **2026.12.11**. Porta els mateixos topònims que la 2026.12.10 i hi afig els senders senyalitzats (taula `sender`: 1.522 senders GR, PR, SL i altres). Les versions anteriors es conserven a les etiquetes `dades-2026.12.10` i `dades-2026.12.9`.
+Versió de les dades: **2026.12.11**. Porta els mateixos topònims que la 2026.12.10 i hi afig els senders senyalitzats (taula `sender`: 1.522 senders GR, PR, SL i altres). La versió anterior (2026.12.10) és a l'historial del repositori (canvi `7022290`) i la 2026.12.9, a l'etiqueta `dades-2026.12.9`.
 
 ## Fonts i llicències
 
